@@ -5,6 +5,7 @@
 ```
 scraper-portfolio/
 ├── README.md                        ← 放 GitHub 首页，客户第一眼看这个
+├── LICENSE                          ← MIT
 ├── requirements.txt
 ├── .gitignore
 ├── project_a_catalog_scraper/
@@ -30,51 +31,72 @@ scraper-portfolio/
 
 ---
 
-## 推之前必须改三处
+## 已经填好的部分
 
-1. **README.md 结尾的联系方式**
-   搜 `<your-email>` 和 `<your-upwork-or-site>`，换成你真实的。
-   不想公开邮箱就只留 GitHub Issues 或一个表单页。
+| 项目 | 值 |
+|---|---|
+| GitHub 用户名 | `imaosh` |
+| 仓库地址 | `https://github.com/imaosh/scraper-portfolio` |
+| 联系方式（README 内） | 微信 `zwzyzndsgkl` |
+| 作者署名 | `imaosh` |
+| 许可证 | MIT，版权人 `imaosh` |
 
-2. **posts/reddit-forhire.md 和 posts/v2ex.md 里的链接**
-   把 `<YOUR GITHUB LINK>` 换成真实仓库地址。
-
-3. **两个 scraper.py 顶部的 `Author: <your name>`**
-   换成你的名字或 GitHub ID。
+所有 `<your-email>` / `<YOUR GITHUB LINK>` 这类占位符都换成了上面的真实值，
+本地 git 也已经 init 并提交了 3 次。
 
 ---
 
-## 推到 GitHub
+## 剩下一步：把公钥加到 GitHub
 
-### 方式一：手机浏览器上传（最快，5 分钟）
+手机已经生成了一把专用 SSH 密钥，公钥是这一串（一行，别换行、别加空格）：
 
-1. GitHub 网页 → New repository → 名字建议 `scraper-portfolio` → **Public**（私有仓库别人看不到，等于没做）→ 不要勾 README
-2. 创建后点 `uploading an existing file`
-3. 把 `scraper-portfolio` 文件夹里的**内容**拖进去（注意：要上传里面的文件和文件夹，不要上传最外层那一层）
-   - 手机上不好拖文件夹的话，就一个一个来：先传 `README.md`、`requirements.txt`、`.gitignore`，再进 `project_a_catalog_scraper` 目录建同名目录传 `scraper.py`
-4. Commit
-
-`.gitignore` 是隐藏文件，网页上传可能选不中。传不上去不影响运行，
-但建议手动新建一个同名文件粘贴内容。
-
-### 方式二：电脑上 git push（推荐，干净）
-
-在电脑上：
-
-```bash
-# 把 zip 解压到电脑，进入目录
-cd scraper-portfolio
-
-# 仓库已经 init 并 commit 过了，只需接上远端
-git remote add origin https://github.com/<你的用户名>/scraper-portfolio.git
-git branch -M main
-git push -u origin main
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHpUSYI3e9+IzGHzugzLGwWYOOjvENOTyBrkKLNkvrQt scraper-portfolio@phone
 ```
 
-推上去之后，GitHub 仓库页右上角 About 栏建议填：
+加到 GitHub：
 
-- Description: `Runnable Python web scraping samples: pagination, retries, resumable crawls, API-vs-browser benchmark`
-- Topics: `python` `web-scraping` `playwright` `beautifulsoup` `data-extraction` `scrapy` `automation`
+1. 手机浏览器打开 `https://github.com/settings/ssh/new`
+   （没登录先登录，账号 `imaosh`）
+2. **Title** 随便填，比如 `phone-proxmox`
+3. **Key type** 保持 `Authentication Key`
+4. **Key** 粘贴上面那一整行
+5. 点 **Add SSH key**，可能要输一次密码
+
+加完回来说一声，一条命令就能推上去。
+
+---
+
+## 如果不想弄 SSH
+
+用浏览器手动上传也行，5 分钟：
+
+1. `https://github.com/new` → 名字填 `scraper-portfolio` → **Public** →
+   不要勾 "Add a README file" → Create
+2. 进仓库点 `uploading an existing file`
+3. 把 `scraper-portfolio` 文件夹里的**内容**拖进去（是里面那层，不是最外层）
+4. Commit changes
+
+手机上传文件夹麻烦的话，按这个顺序一个个来：
+先传 `README.md`、`LICENSE`、`requirements.txt`，
+再进 `project_a_catalog_scraper` 目录建同名目录传 `scraper.py`，
+`project_b_js_render` 同理，最后传 `samples/` 和 `posts/`。
+
+`.gitignore` 是隐藏文件，网页可能选不中，手动新建同名文件粘贴内容即可。
+
+---
+
+## 推上去之后
+
+仓库页右上角 About 栏建议填：
+
+- **Description**：
+  `Runnable Python web scraping samples: pagination, retries, resumable crawls, API-vs-browser benchmark`
+- **Topics**：
+  `python` `web-scraping` `playwright` `beautifulsoup` `data-extraction` `automation`
+
+然后把 `samples/catalog_sample.xlsx` 打开截一张图存手机相册——
+发帖和报价时甩这张图，比说十句管用。
 
 ---
 
@@ -82,14 +104,12 @@ git push -u origin main
 
 **先有仓库，再发帖。** 顺序反了，第一批看到的人点进去是空的，白浪费曝光。
 
-推荐节奏：
-
 | 时间 | 动作 |
 |---|---|
-| 今天 | 推 GitHub，补 About/Topics，把 samples 里的 xlsx 截图存一张 |
+| 今天 | 推 GitHub，补 About/Topics，截图 xlsx |
 | 今天 | 发 V2EX（中文，反馈快，能验证标题有没有吸引力） |
 | 第 2 天 | 发掘金，同步到知乎 |
-| 第 2-3 天 | 发 r/forhire（英文，注意 7 天内同内容只能发一次） |
+| 第 2-3 天 | 发 r/forhire（英文，7 天内同内容只能发一次） |
 | 持续 | 每接到一个问题就写成一篇文章，反哺流量 |
 
 ---
