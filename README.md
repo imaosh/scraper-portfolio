@@ -1,5 +1,7 @@
 # Python Web Scraping — Working Samples
 
+**中文说明 → [README.zh-CN.md](README.zh-CN.md)**
+
 Two production-shaped scrapers you can clone and run in two minutes.
 They are not notebook demos: both handle retries, rate limiting, encoding, and
 resumable runs, and both write clean data files a client can open immediately.
