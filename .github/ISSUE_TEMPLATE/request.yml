@@ -1,0 +1,59 @@
+name: Data extraction request
+description: Tell me the target site and the fields you need, and I will reply with feasibility, timeline and a quote.
+title: "[Request] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out. Fill in the fields below and I will reply within one working day.
+
+        Please only describe **publicly visible** data — information anyone can see in a
+        browser without logging in. Requests for personal information, login-protected
+        content or paywalled material cannot be taken on.
+
+  - type: input
+    id: target
+    attributes:
+      label: Target URL
+      description: The page you want data from, or one example listing page.
+      placeholder: https://example.com/category/books
+    validations:
+      required: true
+
+  - type: textarea
+    id: fields
+    attributes:
+      label: Fields you need
+      description: One per line. If a field only appears on the detail page, say so.
+      value: |
+        - title
+        - price
+        - availability
+        - product URL
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often do you need it
+      options:
+        - One-off (single export)
+        - Daily
+        - Weekly
+        - Monthly
+    validations:
+      required: true
+
+  - type: input
+    id: volume
+    attributes:
+      label: Roughly how many records
+      description: An estimate is fine.
+      placeholder: "e.g. 2,000 records"
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Output format (Excel / CSV / Google Sheets / database), deadline, or what you have already tried.
