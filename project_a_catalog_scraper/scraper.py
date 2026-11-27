@@ -17,7 +17,7 @@ Usage
     python3 scraper.py --pages 0               # whole site (50 pages)
     python3 scraper.py --formats csv
 
-Author: <your name>
+Author: imaosh
 License: MIT
 """
 

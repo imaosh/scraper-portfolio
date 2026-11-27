@@ -130,7 +130,8 @@ I take on:
 - Data cleaning and deduplication — the part clients actually pay for
 - Reusable pipelines — code you can run yourself after handover
 
-**Contact:** `<your-email>` · `<your-upwork-or-site>`
+**Contact:** WeChat `zwzyzndsgkl` — say a few words about the job when you add me.
+You can also open an issue on this repository.
 
 ---
 

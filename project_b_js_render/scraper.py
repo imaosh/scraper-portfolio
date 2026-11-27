@@ -22,6 +22,9 @@ Usage
     python3 scraper.py --mode api
     python3 scraper.py --mode browser
     python3 scraper.py --mode bench     # run both, print the comparison
+
+Author: imaosh
+License: MIT
 """
 
 from __future__ import annotations

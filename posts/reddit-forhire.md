@@ -35,7 +35,7 @@ I build Python scrapers that hand over clean, usable data instead of a folder of
 
 **Proof rather than claims**
 
-- Public repo with two runnable crawlers: <YOUR GITHUB LINK>
+- Public repo with two runnable crawlers: https://github.com/imaosh/scraper-portfolio
 - Sample output: 60 records, 11 fields, zero empty cells — the XLSX is in the repo
 - Same dataset through a JSON endpoint vs a headless browser: 4.1x difference, benchmark included
 
@@ -57,7 +57,7 @@ price and timeline within 24 hours.
 
 ## Notes before posting
 
-1. Replace `<YOUR GITHUB LINK>` with the real repo URL. A post without a link
+1. Replace `https://github.com/imaosh/scraper-portfolio` with the real repo URL. A post without a link
    converts far worse.
 2. r/forhire requires a minimum account age and karma in most periods; if the
    post is auto-removed, message the mods with the removal reason.
